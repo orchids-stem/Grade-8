@@ -1,4 +1,3 @@
-
 #include "AdafruitIO_WiFi.h"
 
 // ---------- Adafruit IO credentials ----------
